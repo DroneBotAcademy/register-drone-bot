@@ -349,6 +349,14 @@
       </div>
     </div>
 
+    <div class="field">
+      <label class="label" for="nameShl">โรงเรียน/สถานศึกษา (ENG)</label>
+      <div class="inp-wrap">
+        <span class="ico"><svg viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></span>
+        <input type="text" id="nameShl" placeholder="The Newton Sixth Form School" autocomplete="off">
+      </div>
+    </div>    
+
   </div>
 
   <div class="divider"></div>
@@ -562,6 +570,7 @@
       nickname:    document.getElementById("nickname").value.trim(),
       nicknameEng: document.getElementById("nicknameEng").value.trim(),
       nameEng:     document.getElementById("nameEng").value.trim(),
+      nameShl:     document.getElementById("nameShl").value.trim(),
       dob:         getDOB(),
       phone:       document.getElementById("phone").value.trim(),
       type:        selectedType,
@@ -628,7 +637,7 @@
 
   // ─── Reset ───
   function resetForm() {
-    ["name","nickname","nicknameEng","nameEng","phone"].forEach(id => document.getElementById(id).value = "");
+    ["name","nickname","nicknameEng","nameEng","phone","nameShl"].forEach(id => document.getElementById(id).value = "");
     ["dobDay","dobMonth","dobYear","courseSelect"].forEach(id => document.getElementById(id).selectedIndex = 0);
     ["nameErr","nickErr","courseErr","branchErr"].forEach(id => document.getElementById(id).classList.remove("show"));
     document.getElementById("branchSelect").value = "hdy";
